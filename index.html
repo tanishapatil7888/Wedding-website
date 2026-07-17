@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forever Moments - Wedding Photography</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#fffaf7;
+    color:#333;
+}
+
+header{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+    url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.3rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    padding:12px 25px;
+    background:#d4af37;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-size:18px;
+}
+
+section{
+    padding:70px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:40px;
+    color:#b8860b;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:0.4s;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+.about{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.stats{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:40px;
+    margin-top:40px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    width:220px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card h2{
+    color:#d4af37;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+.hero h1{
+    font-size:2.5rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero">
+        <h1>Forever Moments</h1>
+        <p>Capturing Love Stories Through Our Lens</p>
+        <a href="#gallery" class="btn">View Gallery</a>
+    </div>
+</header>
+
+<section>
+    <h2 class="section-title">About Us</h2>
+    <div class="about">
+        We are passionate wedding photographers dedicated to capturing
+        the most beautiful and emotional moments of your special day.
+        Every photograph tells a story filled with love, happiness, and memories.
+    </div>
+
+    <div class="stats">
+        <div class="card">
+            <h2>500+</h2>
+            <p>Weddings Covered</p>
+        </div>
+
+        <div class="card">
+            <h2>10+</h2>
+            <p>Years Experience</p>
+        </div>
+
+        <div class="card">
+            <h2>1000+</h2>
+            <p>Happy Clients</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2 class="section-title">Wedding Gallery</h2>
+
+    <div class="gallery">
+
+            <img src="https://wedding-photo-gallery-2026.s3.ap-south-1.amazonaws.com/ai.jpg">
+	    <img src="https://wedding-photo-gallery-2026.s3.ap-south-1.amazonaws.com/couple.jpg">
+    	    <img src="https://wedding-photo-gallery-2026.s3.ap-south-1.amazonaws.com/couple1.jpg">
+            <img src="https://wedding-photo-gallery-2026.s3.ap-south-1.amazonaws.com/family.jpg">
+            <img src="https://wedding-photo-gallery-2026.s3.ap-south-1.amazonaws.com/groom.jpg">
+
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="stats">
+
+        <div class="card">
+            <h2>Pre-Wedding</h2>
+            <p>Creative outdoor and studio shoots.</p>
+        </div>
+
+        <div class="card">
+            <h2>Wedding Day</h2>
+            <p>Complete ceremony coverage.</p>
+        </div>
+
+        <div class="card">
+            <h2>Cinematic Films</h2>
+            <p>Beautiful wedding highlight videos.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h3>Forever Moments Photography</h3>
+    <p>Email: forevermoments@gmail.com</p>
+    <p>Phone: +91 9876543210</p>
+    <p>© 2026 All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

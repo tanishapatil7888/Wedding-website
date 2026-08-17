@@ -10,7 +10,5 @@ This project is hosted on **AWS EC2** and uses **Amazon S3** for storing and del
 
 ---
 
-## 🚀 Live Website
 
-🌐 Website URL:
-http://13.206.121.51/#gallery
+
